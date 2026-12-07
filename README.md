@@ -4,9 +4,9 @@ cat > README.md << 'EOF'
 
 **Name:** Byamugisha Alban
 **Registration number:** 2025/BSE/062/PS
+**Student number:** 2500603090
 **Programme:** Bachelor of Science in Software Engineering (BSE)
-**Course unit:** Internet and Web Design
-**Type of work:** Individual assignment
+**Course unit:** Internet Technology and Web Design
 
 ## About the project
 
