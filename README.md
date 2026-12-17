@@ -1,16 +1,14 @@
-cat > README.md << 'EOF'
-
 # MUST Online Application Portal (Login and Create Account)
 
-**Name:** Byamugisha Alban
-**Registration number:** 2025/BSE/062/PS
-**Student number:** 2500603090
-**Programme:** Bachelor of Science in Software Engineering (BSE)
+My redesign of the Login and Create Account screens of the Mbarara University of Science and Technology (MUST) online application portal, built with plain HTML, CSS and JavaScript.
+
+**Name:** Byamugisha Alban  
+**Programme:** Bachelor of Science in Software Engineering (BSE)  
 **Course unit:** Internet Technology and Web Design
 
-## About the project
+## What it does
 
-This is my redesign of the two main screens of the Mbarara University of Science and Technology (MUST) online application portal: the Login screen and the Create Account screen. I followed how the real portal works, but I came up with my own design.
+It has two screens, Login and Create Account. I followed how the real portal works, but I came up with my own design. The forms check the input in the browser and show error messages.
 
 ## What I followed from the MUST portal
 
@@ -30,6 +28,19 @@ This is my redesign of the two main screens of the Mbarara University of Science
 - A show/hide button on the password field.
 - Form checking with JavaScript and clear error messages under each field.
 - A responsive layout that stacks into one column on phones.
+
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+  </tr>
+</table>
+
+- HTML5, CSS3 and plain JavaScript, with no framework and no build step
+- Poppins and Inter fonts loaded from Google Fonts, so the page needs an internet connection to show them
 
 ## HTML5 practices used
 
@@ -54,7 +65,6 @@ This is my redesign of the two main screens of the Mbarara University of Science
 
 Download or clone the repository and open `index.html` in a web browser. No installation is needed.
 
-## Note
+## Known limits
 
-This is a front end design only. There is no server behind the forms, so no accounts are really created.
-EOF
+This is a front end design only. There is no server behind the forms, so no accounts are really created. The sign in and create account forms only check the input in the browser.
