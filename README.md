@@ -29,7 +29,15 @@ It has two screens, Login and Create Account. I followed how the real portal wor
 - Form checking with JavaScript and clear error messages under each field.
 - A responsive layout that stacks into one column on phones.
 
-## Built with
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+  </tr>
+</table>
 
 - HTML5, CSS3 and plain JavaScript, with no framework and no build step
 - Poppins and Inter fonts loaded from Google Fonts, so the page needs an internet connection to show them
